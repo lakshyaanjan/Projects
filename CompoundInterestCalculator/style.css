@@ -1,0 +1,47 @@
+p{
+    margin: 0;
+}
+body{
+    background-color: aliceblue;
+    font-family: verdana;
+    text-align:center;
+}
+h1{
+    color:grey;
+}
+#clock{
+    display:flex;
+    justify-content: right;
+    margin-right:20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.2em;
+}
+.myDiv{
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    border: 2px solid rgba(0, 0, 0, 0.145) ;
+    margin: auto;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.486);
+    border-radius: 10px;
+}
+#mySub{
+    background-color: green;
+    color:white;
+    font-size:1.35em;
+    border-radius: 5px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    height:30px;
+}
+input{
+    text-align: center;
+    height:25px;
+    font-size: 1.1em;
+}
+#tot{
+    color: rgb(1, 77, 1);
+    font-size:1.3em;
+}
